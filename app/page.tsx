@@ -46,7 +46,7 @@ export default function HomePage() {
                 </figure>
               </div>
               <div className="opening__social">
-                <a className="m-btn" href="https://www.linkedin.com/in/abhishekkank/" target="_blank" rel="noopener"><span className="m-btn__label">LinkedIn</span></a>
+                <a className="m-btn" href="https://www.linkedin.com/in/abhishek-kank-ak47/" target="_blank" rel="noopener"><span className="m-btn__label">LinkedIn</span></a>
                 <a className="m-btn" href="https://github.com/abhishekkank47" target="_blank" rel="noopener"><span className="m-btn__label">GitHub</span></a>
                 <a className="m-btn" href="/cv.pdf" target="_blank" rel="noopener"><span className="m-btn__label">See my CV &rarr;</span></a>
               </div>
