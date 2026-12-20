@@ -45,6 +45,7 @@ export default function HomePage() {
                   <figcaption className="m-text-4">eZpedal Rideshare, live</figcaption>
                 </figure>
               </div>
+              
               <div className="opening__social">
                 <a className="m-btn" href="https://www.linkedin.com/in/abhishek-kank-ak47" target="_blank" rel="noopener"><span className="m-btn__label">LinkedIn</span></a>
                 <a className="m-btn" href="https://github.com/abhishekkank47" target="_blank" rel="noopener"><span className="m-btn__label">GitHub</span></a>
